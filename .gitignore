@@ -1,0 +1,9 @@
+# Dependencies
+node_modules/
+
+# Sensitive files
+proxy.txt
+token.txt
+
+# OS files
+.DS_Store
